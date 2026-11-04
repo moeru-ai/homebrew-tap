@@ -11,11 +11,11 @@ class Auv < Formula
   # during validation. Select the archive by CPU here; the macOS requirement
   # rejects Linux installation before it can use this URL.
   if Hardware::CPU.arm?
-    url "https://github.com/moeru-ai/auv/releases/download/v0.0.41/auv-aarch64-apple-darwin.tar.gz"
-    sha256 "4f5b06cc56dd1c126d3e549649e9a7abc0d9b4ae1071c5216d6cbbbe15c452dd"
+    url "https://github.com/moeru-ai/auv/releases/download/v0.0.43/auv-aarch64-apple-darwin.tar.gz"
+    sha256 "838c3e962ea53b3ef42a64ef6ebf07471740aae9286b34bf0f03a781fc490cc8"
   elsif Hardware::CPU.intel?
-    url "https://github.com/moeru-ai/auv/releases/download/v0.0.41/auv-x86_64-apple-darwin.tar.gz"
-    sha256 "258d7195acf1455c2a95170bc15bd0954558ebe0b74017fad2686a1f1fb0f012"
+    url "https://github.com/moeru-ai/auv/releases/download/v0.0.43/auv-x86_64-apple-darwin.tar.gz"
+    sha256 "b53531da7d6dc007079fd3fed74a350a87765b0f0bfd3f2c4281b522e5657268"
   end
 
   def install
@@ -23,6 +23,6 @@ class Auv < Formula
   end
 
   test do
-    assert_equal "auv 0.0.41", shell_output("#{bin}/auv --version").strip
+    assert_equal "auv 0.0.43", shell_output("#{bin}/auv --version").strip
   end
 end
